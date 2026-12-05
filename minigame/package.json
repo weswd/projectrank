@@ -1,0 +1,10 @@
+{
+  "name": "mortal-cultivation-minigame",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-bloat dual-target (H5 Preview + WeChat Mini-Game) Mortal Cultivation prototypes",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}

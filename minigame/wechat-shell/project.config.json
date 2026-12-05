@@ -1,0 +1,26 @@
+{
+  "description": "Mortal Cultivation Dual-Prototype Mini-Game (9:16 Portrait)",
+  "packOptions": {
+    "ignore": [
+      { "type": "folder", "value": "node_modules" }
+    ]
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": true,
+    "newFeature": true,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
+  },
+  "compileType": "game",
+  "libVersion": "3.5.0",
+  "appid": "wx0000000000000000",
+  "projectname": "mortal-cultivation-arena",
+  "condition": {}
+}

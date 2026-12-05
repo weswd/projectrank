@@ -1,0 +1,140 @@
+name: Deploy Staging Studio (test.projectrank.top)
+
+on:
+  push:
+    branches:
+      - staging
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: staging-deploy
+  cancel-in-progress: false
+
+jobs:
+  gatekeeper-and-deploy:
+    name: Gatekeeper & Staging Deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Gatekeeper 1 — Migration Safety, Legacy Isolation & IP Compliance
+        run: node deploy/verify-migration-safety.mjs
+
+      - name: Gatekeeper 2 — Syntax Check (.mjs)
+        run: |
+          set -euo pipefail
+          while IFS= read -r -d '' file; do
+            node --check "$file"
+          done < <(find scripts deploy minigame studio-server -type f -name '*.mjs' -not -path '*/node_modules/*' -print0)
+
+      - name: Gatekeeper 3 — Studio Server Automated Tests
+        run: node --test studio-server/tests/ops-server.test.mjs
+
+      - name: Gatekeeper 4 — Level Solver & 10k-Run Monte Carlo Verification
+        run: node minigame/tools/verify-levels.mjs
+
+      - name: Gatekeeper 5 — Build Dual-Target H5 & WeChat Mini-Game Outputs
+        run: |
+          set -euo pipefail
+          node minigame/scripts/build.mjs
+          test -f minigame/dist/web/index.html
+          test -f minigame/dist/wechat/game.json
+          test -f minigame/dist/wechat/game.js
+          test -f minigame/dist/wechat/project.config.json
+
+      - name: Prepare SSH Key for Staging Server
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+        run: |
+          set -euo pipefail
+          test -n "${DEPLOY_HOST:-}"
+          test -n "${DEPLOY_USER:-}"
+          test -n "${DEPLOY_SSH_KEY:-}"
+          install -m 700 -d ~/.ssh
+          umask 077
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key
+
+      - name: Deploy ONLY to /www/wwwroot/test.projectrank.top & Reload PM2 studio-staging
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+        run: |
+          set -euo pipefail
+          PORT="${DEPLOY_PORT:-22}"
+          TARGET_DIR="/www/wwwroot/test.projectrank.top"
+
+          ssh -i ~/.ssh/deploy_key -p "$PORT" -o StrictHostKeyChecking=accept-new "${DEPLOY_USER}@${DEPLOY_HOST}" \
+            "mkdir -p ${TARGET_DIR}/studio-server/data ${TARGET_DIR}/minigame/dist ${TARGET_DIR}/scripts ${TARGET_DIR}/deploy ${TARGET_DIR}/docs"
+
+          rsync -az --delete \
+            --exclude '.git/' \
+            --exclude 'backend/' \
+            --exclude 'public/' \
+            --exclude 'node_modules/' \
+            --exclude 'studio-server/data/' \
+            --exclude '.env' \
+            --exclude '.env.*' \
+            -e "ssh -i ~/.ssh/deploy_key -p ${PORT} -o StrictHostKeyChecking=accept-new" \
+            ./ "${DEPLOY_USER}@${DEPLOY_HOST}:${TARGET_DIR}/"
+
+          ssh -i ~/.ssh/deploy_key -p "$PORT" -o StrictHostKeyChecking=accept-new "${DEPLOY_USER}@${DEPLOY_HOST}" \
+            "set -euo pipefail
+             ln -sfn /www/wwwroot/shared/studio-staging.env ${TARGET_DIR}/.env
+             cd ${TARGET_DIR}
+             pm2 startOrReload deploy/ecosystem.studio.config.cjs --only studio-staging --update-env
+             sleep 2
+             curl -fsS http://127.0.0.1:3001/api/health"
+
+      - name: Conditional WeChat Mini-Game Upload (Whitelisted Server)
+        if: ${{ secrets.WECHAT_APPID != '' && secrets.WECHAT_UPLOAD_KEY != '' }}
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          WECHAT_APPID: ${{ secrets.WECHAT_APPID }}
+          WECHAT_UPLOAD_KEY: ${{ secrets.WECHAT_UPLOAD_KEY }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          GITHUB_RUN_NUMBER: ${{ github.run_number }}
+        run: |
+          set -euo pipefail
+          PORT="${DEPLOY_PORT:-22}"
+          TARGET_DIR="/www/wwwroot/test.projectrank.top"
+          KEY_FILE="/tmp/wx-upload-${GITHUB_RUN_ID}.key"
+
+          ssh -i ~/.ssh/deploy_key -p "$PORT" -o StrictHostKeyChecking=accept-new "${DEPLOY_USER}@${DEPLOY_HOST}" \
+            "if [ ! -d /tmp/wx-ci-tools/node_modules/miniprogram-ci ]; then mkdir -p /tmp/wx-ci-tools && npm --prefix /tmp/wx-ci-tools install --no-save miniprogram-ci >/dev/null; fi"
+
+          printf '%s\n' "$WECHAT_UPLOAD_KEY" | ssh -i ~/.ssh/deploy_key -p "$PORT" -o StrictHostKeyChecking=accept-new "${DEPLOY_USER}@${DEPLOY_HOST}" \
+            "set -euo pipefail
+             KEY_FILE='${KEY_FILE}'
+             trap 'rm -f \"\$KEY_FILE\"' EXIT
+             umask 077
+             cat > \"\$KEY_FILE\"
+             cd ${TARGET_DIR}
+             WECHAT_APPID='${WECHAT_APPID}' \
+             WECHAT_PROJECT_PATH='${TARGET_DIR}/minigame/dist/wechat' \
+             WECHAT_PRIVATE_KEY_PATH=\"\$KEY_FILE\" \
+             WECHAT_UPLOAD_VERSION='0.1.${GITHUB_RUN_NUMBER}' \
+             WECHAT_UPLOAD_DESC='staging build ${GITHUB_RUN_NUMBER}' \
+             MINIPROGRAM_CI_PATH='/tmp/wx-ci-tools/node_modules/miniprogram-ci' \
+             REQUIRE_MINIPROGRAM_CI=1 \
+             node scripts/upload-wechat.mjs --strict
+             rm -f \"\$KEY_FILE\""
+
+      - name: Cleanup Local SSH Key
+        if: always()
+        run: rm -f ~/.ssh/deploy_key

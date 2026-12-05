@@ -1,0 +1,15 @@
+{
+  "name": "projectrank-studio-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency Node.js 24 ESM H5 preview server, telemetry collector, and read-only ops digest API",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "report": "node src/ops-report.mjs",
+    "test": "node --test tests/ops-server.test.mjs"
+  }
+}
