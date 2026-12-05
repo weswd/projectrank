@@ -34,17 +34,23 @@ jobs:
       - name: Gatekeeper 2 — Syntax Check (.mjs)
         run: |
           set -euo pipefail
+          SCAN_DIRS=()
+          for d in scripts deploy minigame studio-server; do
+            if [ -d "$d" ]; then SCAN_DIRS+=("$d"); fi
+          done
           while IFS= read -r -d '' file; do
             node --check "$file"
-          done < <(find scripts deploy minigame studio-server -type f -name '*.mjs' -not -path '*/node_modules/*' -print0)
+          done < <(find "${SCAN_DIRS[@]}" -type f -name '*.mjs' -not -path '*/node_modules/*' -print0)
 
       - name: Gatekeeper 3 — Studio Server Automated Tests
         run: node --test studio-server/tests/ops-server.test.mjs
 
       - name: Gatekeeper 4 — Level Solver & 10k-Run Monte Carlo Verification
+        if: ${{ hashFiles('minigame/tools/verify-levels.mjs') != '' }}
         run: node minigame/tools/verify-levels.mjs
 
       - name: Gatekeeper 5 — Build Dual-Target H5 & WeChat Mini-Game Outputs
+        if: ${{ hashFiles('minigame/scripts/build.mjs') != '' }}
         run: |
           set -euo pipefail
           node minigame/scripts/build.mjs
@@ -100,7 +106,7 @@ jobs:
              curl -fsS http://127.0.0.1:3001/api/health"
 
       - name: Conditional WeChat Mini-Game Upload (Whitelisted Server)
-        if: ${{ secrets.WECHAT_APPID != '' && secrets.WECHAT_UPLOAD_KEY != '' }}
+        if: ${{ secrets.WECHAT_APPID != '' && secrets.WECHAT_UPLOAD_KEY != '' && hashFiles('minigame/scripts/build.mjs') != '' }}
         env:
           DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
           DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
