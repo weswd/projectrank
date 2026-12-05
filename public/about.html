@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectRank — About & Rules</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 顶部 Navbar：完全继承 index.html 1:1 尺寸与样式 -->
+    <header class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="logo">
+                ProjectRank
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html" data-i18n="leaderboard">
+                    Leaderboard
+                </a>
+                <a href="about.html" class="active" data-i18n="aboutNav">
+                    About
+                </a>
+            </nav>
+
+            <div class="nav-right">
+                <div class="nav-online">
+                    <span class="online-dot"></span>
+                    <span id="navOnline">1</span>
+                    <span data-i18n="online">在线</span>
+                </div>
+
+                <button class="language-button" id="languageButton" onclick="toggleLanguage()">
+                    中文 / EN
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主体内容容器：严格维持 min(1040px, calc(100% - 32px)) 宽度 -->
+    <main class="container">
+
+        <!-- 关于 ProjectRank 卡片 -->
+        <section class="boost-card">
+            <div class="boost-title">
+                <h1 data-i18n="aboutTitle">关于 ProjectRank</h1>
+                <p data-i18n="heroText">
+                    ProjectRank 是一个透明的公开项目排行榜，创作者既可免费提交展示产品，也可以通过竞价提升曝光度。无广告、无 API Key、无收益分成，排名完全取决于出价 —— 简单纯粹。
+                </p>
+            </div>
+
+            <!-- 官方推荐位 Banner -->
+            <div
+                style="margin-top: 24px; padding: 18px 20px; background: #fff7ed; border: 1px solid #ffedd5; border-radius: 14px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+                <div>
+                    <strong style="display: block; font-size: 13px; color: #9a3412;"
+                        data-i18n="recommendTitle">想要官方推荐位？</strong>
+                    <span style="font-size: 11px; color: #c2410c;"
+                        data-i18n="recommendDesc">发送邮件联系我们，有机会获得首页官方推荐展示。</span>
+                </div>
+                <a href="mailto:shshduuw1@gmail.com"
+                    style="padding: 8px 16px; background: #ea580c; color: #fff; font-size: 11px; font-weight: 700; border-radius: 8px; transition: background 0.15s ease;"
+                    onmouseover="this.style.background='#c2410c'" onmouseout="this.style.background='#ea580c'">
+                    shshduuw1@gmail.com
+                </a>
+            </div>
+        </section>
+
+        <!-- 实时数据卡片组 -->
+        <section class="top-section" style="grid-template-columns: repeat(3, 1fr);">
+            <div class="top-card">
+                <span
+                    style="display: block; font-size: 10px; font-weight: 600; color: var(--muted); margin-bottom: 6px;"
+                    data-i18n="statProjects">收录项目总数</span>
+                <strong id="stat-projects" style="font-size: 22px; font-weight: 800; color: #0f172a;">--</strong>
+            </div>
+            <div class="top-card">
+                <span
+                    style="display: block; font-size: 10px; font-weight: 600; color: var(--muted); margin-bottom: 6px;"
+                    data-i18n="statHighestBid">最高竞价</span>
+                <strong id="stat-highest-bid" style="font-size: 22px; font-weight: 800; color: #0f172a;">$0</strong>
+            </div>
+            <div class="top-card">
+                <span
+                    style="display: block; font-size: 10px; font-weight: 600; color: var(--muted); margin-bottom: 6px;"
+                    data-i18n="statTotalFunded">累计竞价总额</span>
+                <strong id="stat-total-funded" style="font-size: 22px; font-weight: 800; color: #0f172a;">$0</strong>
+            </div>
+        </section>
+
+        <!-- 规则卡片 -->
+        <section class="leaderboard" style="padding: 28px; margin-top: 18px;">
+            <div style="margin-bottom: 24px;">
+                <h2 style="font-size: 18px; font-weight: 800; margin: 0 0 6px 0; color: #0f172a;"
+                    data-i18n="rulesTitle">竞价与排名规则</h2>
+                <p style="font-size: 12px; color: var(--muted); margin: 0;" data-i18n="rulesDesc">
+                    ProjectRank 是公开榜单。出价即可提升名次，排名完全由竞价金额决定，没有任何隐性规则。
+                </p>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 20px;">
+                <!-- 1. 排名机制 -->
+                <div>
+                    <h3 style="font-size: 13px; font-weight: 700; color: #0f172a; margin: 0 0 8px 0;"
+                        data-i18n="rule1Title">1. 排名计算机制</h3>
+                    <ul style="margin: 0; padding-left: 18px; font-size: 12px; color: #475569; line-height: 1.7;">
+                        <li data-i18n="rule1_1"><strong>免费与付费提交：</strong> 你可以完全免费提交项目入驻榜单。付费竞价最低 $0.1 美元起，以整美元为单位（每次递增
+                            $1）。</li>
+                        <li data-i18n="rule1_2"><strong>争夺榜首 #1：</strong> 登顶榜首的竞价需至少比当前最高价高出 $1。较低的出价依然会将你的项目排在对应的出价名次。
+                        </li>
+                        <li data-i18n="rule1_3"><strong>平局规则：</strong> 当出价相同，按照提交时间先后排序 — 较早出价的项目保持较高排名。</li>
+                        <li data-i18n="rule1_4"><strong>追加竞价：</strong> 再次输入相同的网址或账号即可提升排名，你只需要支付差价。其他人无法通过仅支付差价来夺取你的排名。
+                        </li>
+                        <li data-i18n="rule1_5"><strong>唯一路径辨识：</strong> App Store、Play Store、GitHub 等平台链接按具体路径区分，不同的
+                            App 不会共享同一个竞价。</li>
+                    </ul>
+                </div>
+
+                <!-- 2. 提交内容 -->
+                <div>
+                    <h3 style="font-size: 13px; font-weight: 700; color: #0f172a; margin: 0 0 8px 0;"
+                        data-i18n="rule2Title">2. 允许提交的内容</h3>
+                    <ul style="margin: 0; padding-left: 18px; font-size: 12px; color: #475569; line-height: 1.7;">
+                        <li data-i18n="rule2_1">产品官网、SaaS 落地页或公开的 X (@handle) 个人主页。</li>
+                        <li data-i18n="rule2_2"><strong>禁止链接：</strong> 不允许提交群聊或邀请链接（Telegram, WhatsApp, Discord, Signal
+                            等）。榜单仅展示产品与主页，不接受群组。</li>
+                        <li data-i18n="rule2_3"><strong>内容限制：</strong> 严禁提交任何成人、违法或敏感违规内容。</li>
+                        <li data-i18n="rule2_4"><strong>干净 URL：</strong> 推广返佣标签、追踪参数及短网址会被自动清理或解析替换为真实链接。</li>
+                    </ul>
+                </div>
+
+                <!-- 3. 分类 -->
+                <div>
+                    <h3 style="font-size: 13px; font-weight: 700; color: #0f172a; margin: 0 0 6px 0;"
+                        data-i18n="rule3Title">3. 分类调整</h3>
+                    <p style="margin: 0; font-size: 12px; color: #475569; line-height: 1.6;" data-i18n="rule3Desc">
+                        现有项目的分类由系统自动识别。如果你的产品分类不准确，请发送邮件至 <a href="mailto:shshduuw1@gmail.com"
+                            style="color: var(--purple); font-weight: 600;">shshduuw1@gmail.com</a> 联系我们人工调整。
+                    </p>
+                </div>
+
+                <!-- 4. 支付机制 -->
+                <div>
+                    <h3 style="font-size: 13px; font-weight: 700; color: #0f172a; margin: 0 0 6px 0;"
+                        data-i18n="rule4Title">4. 支付成功后</h3>
+                    <p style="margin: 0; font-size: 12px; color: #475569; line-height: 1.6;" data-i18n="rule4Desc">
+                        支付成功后，你的项目将立即公开上榜，用户点击直接跳转到你提交的原始网址。成功的支付是锁定和更新排名的唯一依据。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 页脚 -->
+        <footer style="margin-top: 40px; text-align: center; font-size: 11px; color: var(--muted);">
+            <span data-i18n="footerTagline">Built for Builders</span>
+            <span style="margin: 0 6px;">•</span>
+            <a href="index.html" style="color: var(--muted);" data-i18n="leaderboard">Leaderboard</a>
+            <span style="margin: 0 6px;">•</span>
+            <a href="mailto:shshduuw1@gmail.com" style="color: var(--muted);" data-i18n="footerContact">Contact Us</a>
+        </footer>
+
+    </main>
+
+    <!-- 语言切换与数据读取 -->
+    <script>
+        const i18nData = {
+            zh: {
+                leaderboard: "Leaderboard",
+                aboutNav: "About",
+                online: "在线",
+                aboutTitle: "关于 ProjectRank",
+                heroText: "ProjectRank 是一个透明的公开项目排行榜，创作者既可免费提交展示产品，也可以通过出价提升曝光度。无广告、无 API Key、无收益分成，排名完全取决于出价 —— 简单纯粹。",
+                recommendTitle: "想要官方推荐位？",
+                recommendDesc: "发送邮件联系我们，有机会获得首页官方推荐展示。",
+                statProjects: "收录项目总数",
+                statHighestBid: "最高竞价",
+                statTotalFunded: "累计竞价总额",
+                rulesTitle: "竞价与排名规则",
+                rulesDesc: "ProjectRank 是公开榜单。出价即可提升名次，排名完全由竞价金额决定，没有任何隐性规则。",
+                rule1Title: "1. 排名计算机制",
+                rule1_1: "<strong>免费与付费提交：</strong> 你可以完全免费提交项目入驻榜单。付费竞价最低 $0.1 美元起，以整美元为单位（每次递增 $1）。",
+                rule1_2: "<strong>争夺榜首 #1：</strong> 登顶榜首的竞价需至少比当前最高价高出 $1。较低的出价依然会将你的项目排在对应的出价名次。",
+                rule1_3: "<strong>平局规则：</strong> 当出价相同，按照提交时间先后排序 — 较早出价的项目保持较高排名。",
+                rule1_4: "<strong>追加竞价：</strong> 再次输入相同的网址或账号即可提升排名，你只需要支付差价。其他人无法通过仅支付差价来夺取你的排名。",
+                rule1_5: "<strong>唯一路径辨识：</strong> App Store、Play Store、GitHub 等平台链接按具体路径区分，不同的 App 不会共享同一个竞价。",
+                rule2Title: "2. 允许提交的内容",
+                rule2_1: "产品官网、SaaS 落地页或公开的 X (@handle) 个人主页。",
+                rule2_2: "<strong>禁止链接：</strong> 不允许提交群聊或邀请链接（Telegram, WhatsApp, Discord, Signal 等）。榜单仅展示产品与主页，不接受群组。",
+                rule2_3: "<strong>内容限制：</strong> 严禁提交任何成人、违法或敏感违规内容。",
+                rule2_4: "<strong>干净 URL：</strong> 推广返佣标签、追踪参数及短网址会被自动清理或解析替换为真实链接。",
+                rule3Title: "3. 分类调整",
+                rule3Desc: "现有项目的分类由系统自动识别。如果你的产品分类不准确，请发送邮件至 <a href='mailto:shshduuw1@gmail.com' style='color: var(--purple); font-weight: 600;'>shshduuw1@gmail.com</a> 联系我们人工调整。",
+                rule4Title: "4. 支付成功后",
+                rule4Desc: "支付成功后，你的项目将立即公开上榜，用户点击直接跳转到你提交的原始网址。成功的支付是锁定和更新排名的唯一依据。",
+                footerTagline: "Built for Builders",
+                footerContact: "联系我们"
+            },
+            en: {
+                leaderboard: "Leaderboard",
+                aboutNav: "About",
+                online: "online",
+                aboutTitle: "About ProjectRank",
+                heroText: "ProjectRank is a transparent leaderboard where creators showcase their products for free or boost visibility through custom bidding. No ads, no API keys, and no revenue sharing. Rank is the bid — nothing else.",
+                recommendTitle: "Want official recommendation?",
+                recommendDesc: "Email us to get officially featured on our homepage.",
+                statProjects: "Total Projects",
+                statHighestBid: "Highest Bid",
+                statTotalFunded: "Total Bids Value",
+                rulesTitle: "Rules & Ranking",
+                rulesDesc: "ProjectRank is a public leaderboard. You pay to stand above everyone else. Rank is determined purely by the bid amount — nothing else.",
+                rule1Title: "1. How ranking works",
+                rule1_1: "<strong>Free & Paid Listings:</strong> You can submit your project for free to get listed. Paid listings require whole US dollars ($0.1 minimum, $1 at a time).",
+                rule1_2: "<strong>Taking #1 Rank:</strong> Claiming the top spot costs at least $1 more than the current highest bid. Paying less still puts you on the board at whatever rank that bid can take.",
+                rule1_3: "<strong>Tie Breaking:</strong> Equal bids stay in the order they were placed — the older bid keeps the higher rank.",
+                rule1_4: "<strong>Raising Your Listing:</strong> Enter the same website or handle again to raise that listing. You only pay the difference. Someone else cannot take your rank by paying that difference.",
+                rule1_5: "<strong>Unique Paths:</strong> Platform links (App Store, Play Store, GitHub) are keyed by their path so different apps don't share a bid.",
+                rule2Title: "2. What you can list",
+                rule2_1: "A product website, SaaS landing page, or public X (@handle).",
+                rule2_2: "<strong>Prohibited Links:</strong> Chat and invite links (Telegram, WhatsApp, Discord, Signal) are not allowed. The board is for products and profiles, not group chats.",
+                rule2_3: "<strong>Content Restrictions:</strong> Links to adult or sexual content are strictly prohibited.",
+                rule2_4: "<strong>Clean URLs:</strong> Affiliate tags, referral query parameters, and link shorteners are automatically stripped or expanded.",
+                rule3Title: "3. Categories",
+                rule3Desc: "Categories for existing listings are automatically processed. If your product is categorized incorrectly, contact us via email at <a href='mailto:shshduuw1@gmail.com' style='color: var(--purple); font-weight: 600;'>shshduuw1@gmail.com</a> to have it adjusted.",
+                rule4Title: "4. After you pay",
+                rule4Desc: "Your listing is public immediately. Direct clicks go to the exact clean URL you submitted. A completed payment is what claims and locks the rank.",
+                footerTagline: "Built for Builders",
+                footerContact: "Contact Us"
+            }
+        };
+
+        // 保持全局 Key 一致
+        const STORAGE_KEY = 'projectrank-language';
+        let currentLang = localStorage.getItem(STORAGE_KEY) || 'zh';
+
+        function updateLanguageUI() {
+            const langData = i18nData[currentLang] || i18nData.zh;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (langData[key]) {
+                    el.innerHTML = langData[key];
+                }
+            });
+            document.documentElement.lang = currentLang === 'zh' ? 'zh-CN' : 'en';
+        }
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'zh' ? 'en' : 'zh';
+            localStorage.setItem(STORAGE_KEY, currentLang); // 统一存入 projectrank-language
+            updateLanguageUI();
+        }
+
+        // 监听跨标签页同步
+        window.addEventListener("storage", (e) => {
+            if (e.key === STORAGE_KEY && e.newValue) {
+                currentLang = e.newValue;
+                updateLanguageUI();
+            }
+        });
+
+        document.addEventListener("DOMContentLoaded", async () => {
+            updateLanguageUI();
+
+            try {
+                // 请求热度榜（mode=clicks）第一页数据，获取热度榜收录的项目总数
+                const res = await fetch('/api/rankings?mode=clicks&page=1');
+                if (res.ok) {
+                    const result = await res.json();
+
+                    if (result.success && result.data) {
+                        const items = result.data.items || [];
+
+                        // 1. 收录项目总数：读取热度榜对应的总数 total
+                        const totalProjects = result.data.total ?? items.length;
+
+                        // 2. 最高竞价：计算项目中的最高 funded 金额
+                        let highestBid = 0;
+                        if (items.length > 0) {
+                            highestBid = Math.max(...items.map(p => parseFloat(p.total_funded || p.current_bid || 0)));
+                        }
+
+                        // 3. 累计竞价总额：优先读取后端全局汇总值 total_funded_all
+                        const totalFunded = result.data.total_funded_all ?? items.reduce((sum, p) => sum + parseFloat(p.total_funded || 0), 0);
+
+                        // 更新渲染页面 DOM 节点
+                        document.getElementById('stat-projects').textContent = totalProjects.toLocaleString();
+                        document.getElementById('stat-highest-bid').textContent = `$${highestBid.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 2 })}`;
+                        document.getElementById('stat-total-funded').textContent = `$${totalFunded.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 2 })}`;
+                    }
+                }
+            } catch (err) {
+                console.error("加载统计数据失败:", err);
+            }
+        });
+    </script>
+</body>
+
+</html>

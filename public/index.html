@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectRank — Leaderboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script
+        src="https://www.paypal.com/sdk/js?client-id=AaVtIHlmbNgzgpc6rPn-R3oi5EccSk6WqUZG6KzfjX7sVYMuCge7rs37jQ-ahJ9epL9tiFUShByST4KC&currency=USD"></script>
+</head>
+
+
+<body>
+
+
+    <header class="navbar">
+
+        <div class="nav-inner">
+
+            <a href="#" class="logo">
+                ProjectRank
+            </a>
+
+            <nav class="nav-links">
+
+                <a href="#leaderboard" class="active" data-i18n="leaderboard">
+                    Leaderboard
+                </a>
+
+                <a href="about.html">About</a>
+
+            </nav>
+
+            <div class="nav-right">
+
+                <div class="nav-online">
+
+                    <span class="online-dot"></span>
+
+                    <span id="navOnline">
+                        0
+                    </span>
+
+                    <span data-i18n="online">
+                        在线
+                    </span>
+
+                </div>
+
+                <button class="language-button" id="languageButton">
+                    中文 / EN
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+
+        <section class="boost-card">
+
+            <div class="boost-header">
+
+                <div class="boost-title">
+
+                    <h1 data-i18n="boostTitle">
+                        提升你的排名
+                    </h1>
+
+                    <p data-i18n="boostSubtitle">
+                        输入网址与竞价金额，让你的项目进入排行榜
+                    </p>
+
+                </div>
+
+                <div class="stats">
+
+                    <div class="stat-item">
+
+                        <strong id="onlineCount">
+                            0
+                        </strong>
+
+                        <span data-i18n="online">
+                            在线
+                        </span>
+
+                    </div>
+
+                    <div class="stat-item">
+
+                        <strong id="clickCount">
+                            0
+                        </strong>
+
+                        <span data-i18n="totalClicks">
+                            总点击量
+                        </span>
+
+                    </div>
+
+                    <div class="stat-item">
+
+                        <strong id="fundedCount">
+                            $0
+                        </strong>
+
+                        <span data-i18n="funded">
+                            已资助
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="input-group">
+
+                    <label data-i18n="projectUrl">
+                        项目网址
+                    </label>
+
+                    <input id="projectUrl" type="text" placeholder="yourproject.com">
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label data-i18n="bidAmount">
+                        竞价金额
+                    </label>
+
+                    <div class="amount-wrapper">
+
+                        <span>$</span>
+
+                        <input id="bidAmount" type="number" min="1" value="5">
+
+                    </div>
+
+                </div>
+
+
+                <button class="boost-button" id="boostButton" data-i18n="boostButton">
+                    立即提升排名
+                </button>
+
+            </div>
+
+
+            <div class="boost-bottom">
+
+                <!-- 动态从后端加载关键词的容器 -->
+                <div class="tags" id="projectKeywordsContainer">
+                    <!-- 首次从后端 API 加载，也可带默认 Loading 状态 -->
+                </div>
+
+                <div class="estimated-rank">
+
+                    <span data-i18n="estimatedRank">
+                        预计排名第
+                    </span>
+
+                    <strong id="estimatedRank">
+                        43
+                    </strong>
+
+                    <span data-i18n="rankUnit">
+                        位
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="top-section">
+
+            <div class="top-card clicks-card">
+
+                <div class="top-header">
+
+                    <h2 data-i18n="clickTop">
+                        点击量 Top 5
+                    </h2>
+
+                    <span class="live">
+                        LIVE
+                    </span>
+
+                </div>
+
+                <div id="clickTopList"></div>
+
+            </div>
+
+
+            <div class="top-card funded-card">
+
+                <div class="top-header">
+
+                    <h2 data-i18n="fundTop">
+                        充值金额 Top 5
+                    </h2>
+
+                    <span class="live">
+                        LIVE
+                    </span>
+
+                </div>
+
+                <div id="fundedTopList"></div>
+
+            </div>
+
+        </section>
+
+
+        <section class="leaderboard" id="leaderboard">
+
+            <div class="leaderboard-header">
+
+                <div class="leaderboard-title">
+
+                    <h2 data-i18n="projectLeaderboard">
+                        项目排行榜
+                    </h2>
+
+                    <p id="pageInfo">
+                        0–0 / 0
+                    </p>
+
+                </div>
+
+
+                <div class="leaderboard-controls">
+                    <div class="keyword-search-container">
+                        <div class="combo-select-wrapper" id="comboWrapper1">
+                            <input type="text" class="combo-input" id="kwInput1" placeholder="关键词"
+                                data-i18n-ph="kw1Placeholder" autocomplete="off" style="padding-right: 28px;">
+                            <!-- 一键清空小图标（默认隐藏） -->
+                            <span class="combo-clear-btn" id="comboClearBtn1" style="display: none;">&times;</span>
+                            <div class="combo-dropdown" id="comboDropdown1"></div>
+                        </div>
+                    </div>
+
+
+                    <div class="rank-switch">
+                        <button class="switch-button active" data-mode="funded" data-i18n="fundedRank">金额榜</button>
+                        <button class="switch-button" data-mode="hot" data-i18n="hotRank">热度榜</button>
+                        <button class="switch-button" data-mode="recommended" data-i18n="recommendedRank">官方推荐</button>
+                        <button class="switch-button" data-mode="free" data-i18n="freeRank">免费榜</button>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div id="rankingList"></div>
+
+
+            <div class="pagination" id="pagination">
+            </div>
+
+        </section>
+
+
+        <section class="about" id="about">
+
+            <h2 data-i18n="about">
+                About
+            </h2>
+
+            <p data-i18n="aboutText">
+                ProjectRank 是一个透明的项目排行榜，创作者既可免费提交展示产品，也可通过竞价快速提升曝光。
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <div class="modal-overlay hidden" id="paymentModal">
+
+        <div class="payment-modal">
+
+            <button class="close-modal" id="closeModal">
+                ×
+            </button>
+
+
+            <h2 data-i18n="paymentTitle">
+                完成支付
+            </h2>
+
+
+            <p class="payment-description" data-i18n="paymentDescription">
+                支付成功后，你的项目将自动加入排行榜。
+            </p>
+
+
+            <div class="payment-project">
+
+                <div class="payment-logo-box">
+
+                    <img id="paymentLogo" src="" alt="Project logo">
+
+                </div>
+
+                <div>
+
+                    <strong id="paymentDomain">
+                        yourproject.com
+                    </strong>
+
+                    <span data-i18n="paymentProject">
+                        项目排名提升
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="payment-form-group">
+                <label data-i18n="projectSummary">项目简介</label>
+
+                <input id="projectSummary" type="text" placeholder="一句话介绍你的项目" data-i18n-ph="summaryPlaceholder">
+            </div>
+
+            <div class="payment-form-group">
+                <label data-i18n="contactEmail">联系邮箱</label>
+
+                <input id="contactEmail" type="email" placeholder="your@email.com" required>
+            </div>
+
+
+            <div class="payment-amount">
+
+                <span data-i18n="paymentAmount">
+                    支付金额
+                </span>
+
+                <strong id="paymentAmount">
+                    $500
+                </strong>
+
+            </div>
+
+
+            <div class="paypal-box">
+
+                <div class="paypal-brand">
+                    PayPal
+                </div>
+
+                <p data-i18n="paypalText">
+                    支付将通过 PayPal 安全完成。
+                </p>
+
+            </div>
+
+
+            <!-- <button class="payment-button" id="paymentButton" data-i18n="payNow">
+                使用 PayPal 支付
+            </button> -->
+
+
+            <!-- 你现有的支付按钮 -->
+            <button class="payment-button" id="paymentButton" data-i18n="payNow" onclick="handlePaymentClick()">
+                使用 PayPal 支付
+            </button>
+
+            <!-- 必须：PayPal 官方按钮动态渲染容器（默认可先隐藏或直接用来挂载） -->
+            <div id="paypal-button-container" style="margin-top: 15px;"></div>
+
+            <div class="payment-security-row">
+                <span class="payment-security" data-i18n="securePayment">🔒 安全支付 · 支付成功后自动更新排名</span>
+                <span class="skip-submit-btn" id="skipSubmitBtn" data-i18n="skipSubmit">不支付直接提交</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="toast" id="toast">
+    </div>
+    <!-- 赞助/竞价弹窗 Modal -->
+    <div id="fundModal" class="modal-backdrop" style="display: none;">
+        <div class="modal-content">
+            <button class="modal-close-btn" onclick="closeFundModal()">&times;</button>
+
+            <h3 class="modal-title">Sponsor / Bid Project</h3>
+            <p class="modal-subtitle" id="modalProjectName">Project Name</p>
+
+            <div class="modal-body">
+                <label for="fundAmountInput" class="input-label">Support Amount (USD)</label>
+                <div class="amount-input-wrapper">
+                    <span class="currency-symbol">$</span>
+                    <input type="number" id="fundAmountInput" value="10.00" min="1" step="1" placeholder="10.00" />
+                </div>
+
+                <!-- PayPal 官方按钮渲染容器 -->
+                <div id="paypal-button-container" class="paypal-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
