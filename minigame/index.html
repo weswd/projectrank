@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>指尖解结 · 30关百变阵型挑战</title>
+  <style>
+    :root {
+      --bg-void: #060911;
+      --bg-obsidian: #0B1120;
+      --bg-panel: #1E293B;
+      --border-gold: rgba(245, 158, 11, 0.55);
+      --emerald: #10B981;
+      --amber: #F59E0B;
+      --text-primary: #F8FAFC;
+      --text-muted: #94A3B8;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg-void);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif;
+    }
+
+    .arena-shell {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+    }
+
+    .phone-frame {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      max-width: 410px;
+      max-height: 820px;
+      aspect-ratio: 360 / 680;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-obsidian);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.75);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+
+    @media (max-width: 450px) {
+      .phone-frame {
+        max-width: 100%;
+        max-height: 100%;
+        border-radius: 0;
+      }
+    }
+
+    #game-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      touch-action: none;
+    }
+
+    .mc-ad-sim-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 9, 17, 0.84);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 90;
+      padding: 20px;
+    }
+
+    .mc-ad-sim-card {
+      width: 100%;
+      max-width: 340px;
+      background: var(--bg-panel);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 18px;
+      padding: 22px 20px;
+      text-align: center;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    .mc-ad-sim-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--amber);
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid var(--border-gold);
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin-bottom: 10px;
+    }
+
+    .mc-ad-sim-title {
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .mc-ad-sim-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      line-height: 1.45;
+    }
+
+    .mc-ad-sim-bar {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: #0F172A;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .mc-ad-sim-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, #10B981, #F59E0B);
+      transition: width 60ms linear;
+    }
+
+    .mc-ad-sim-timer {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--emerald);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .club-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 9, 17, 0.74);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 80;
+    }
+
+    .club-backdrop.open {
+      display: flex;
+    }
+
+    .club-sheet {
+      width: 100%;
+      max-width: 410px;
+      background: var(--bg-panel);
+      border-top: 1.5px solid var(--border-gold);
+      border-radius: 20px 20px 0 0;
+      padding: 18px 18px calc(22px + env(safe-area-inset-bottom));
+      box-shadow: 0 -10px 36px rgba(0, 0, 0, 0.65);
+    }
+
+    .club-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .club-title {
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .club-meta {
+      font-size: 12px;
+      color: var(--emerald);
+      font-weight: 600;
+    }
+
+    .club-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-primary);
+      cursor: pointer;
+    }
+
+    .fb-stars {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .fb-star {
+      flex: 1;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(15, 23, 42, 0.7);
+      color: var(--text-muted);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .fb-star.active {
+      border-color: var(--amber);
+      color: #FDE68A;
+      background: rgba(245, 158, 11, 0.2);
+    }
+
+    .fb-input {
+      width: 100%;
+      background: #0F172A;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 10px;
+      padding: 10px 12px;
+      color: var(--text-primary);
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    .club-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      flex: 1;
+      height: 44px;
+      border-radius: 12px;
+      border: none;
+      background: var(--emerald);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-share {
+      flex: 1;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--border-gold);
+      background: rgba(245, 158, 11, 0.16);
+      color: #FDE68A;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .toast-banner {
+      position: fixed;
+      bottom: 84px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(15, 23, 42, 0.94);
+      border: 1px solid var(--border-gold);
+      color: #FDE68A;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 180ms ease;
+      z-index: 100;
+      white-space: nowrap;
+    }
+
+    .toast-banner.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="arena-shell">
+    <div class="phone-frame">
+      <canvas id="game-canvas" width="360" height="680"></canvas>
+    </div>
+  </div>
+
+  <div id="toast-banner" class="toast-banner"></div>
+
+  <div id="club-modal" class="club-backdrop" role="dialog" aria-label="微信游戏圈讨论">
+    <div class="club-sheet">
+      <div class="club-header">
+        <div>
+          <div class="club-title">💬 微信游戏圈（测试社区预览）</div>
+          <div id="club-level-meta" class="club-meta">当前进度：第 1 / 30 关</div>
+        </div>
+        <button id="club-close" class="club-close" aria-label="关闭">✕</button>
+      </div>
+
+      <div class="fb-stars">
+        <button class="fb-star" data-star="1">1★</button>
+        <button class="fb-star" data-star="2">2★</button>
+        <button class="fb-star" data-star="3">3★</button>
+        <button class="fb-star" data-star="4">4★</button>
+        <button class="fb-star active" data-star="5">5★</button>
+      </div>
+
+      <input id="fb-comment" class="fb-input" type="text" maxlength="140" placeholder="晒攻略、吐槽难关，或给本关打个分吧～" />
+      <div class="club-actions">
+        <button id="club-share-btn" class="btn-share">📤 分享给好友</button>
+        <button id="fb-submit" class="btn-primary">发帖到游戏圈</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

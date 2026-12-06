@@ -1,0 +1,26 @@
+{
+  "description": "Untangle Ropes 30-Level Progressive Mini-Game (9:16 Portrait)",
+  "packOptions": {
+    "ignore": [
+      { "type": "folder", "value": "node_modules" }
+    ]
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": true,
+    "newFeature": true,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
+  },
+  "compileType": "game",
+  "libVersion": "3.5.0",
+  "appid": "wxbfa507c2ddd56c39",
+  "projectname": "untangle-ropes-arena",
+  "condition": {}
+}

@@ -1,0 +1,12 @@
+{
+  "name": "untangle-ropes-minigame",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-bloat dual-target (H5 Preview + WeChat Mini-Game) 30-level progressive Untangle Ropes mini-game",
+  "scripts": {
+    "generate-levels": "node tools/generate-rope-levels.mjs",
+    "verify-levels": "node tools/verify-levels.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

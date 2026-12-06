@@ -1,0 +1,6727 @@
+{
+  "version": 1,
+  "totalLevels": 30,
+  "levels": [
+    {
+      "level": 1,
+      "name": "初心方阵",
+      "shape": "square",
+      "hint": "拖动任意白边绳头到空孔，解开第1个交叉！",
+      "guide": {
+        "type": "poly",
+        "pts": [
+          {
+            "x": 92,
+            "y": 216
+          },
+          {
+            "x": 268,
+            "y": 216
+          },
+          {
+            "x": 268,
+            "y": 392
+          },
+          {
+            "x": 92,
+            "y": 392
+          }
+        ]
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 96,
+          "y": 218,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 264,
+          "y": 218,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 264,
+          "y": 390,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 96,
+          "y": 390,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 180,
+          "y": 174,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 180,
+          "y": 432,
+          "locked": false
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 1,
+          "b": 0,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 5,
+          "b": 4,
+          "z": 2,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 1,
+      "optimalMoves": 1,
+      "maxMoves": 6,
+      "lockedPinId": -1,
+      "solutionPath": [
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "name": "蜂巢六边",
+      "shape": "hexagon",
+      "hint": "六边形 8 孔阵 · 先解开 1 根绳即可打开局面",
+      "guide": {
+        "type": "ellipse",
+        "rx": 112,
+        "ry": 112
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 192,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 277,
+          "y": 248,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 277,
+          "y": 360,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 180,
+          "y": 416,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 83,
+          "y": 360,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 83,
+          "y": 248,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 146,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 214,
+          "y": 304,
+          "locked": false
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 7,
+          "b": 5,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 3,
+          "b": 0,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 1,
+          "b": 4,
+          "z": 3,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 3,
+      "optimalMoves": 2,
+      "maxMoves": 8,
+      "lockedPinId": -1,
+      "solutionPath": [
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 6
+        },
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "name": "寒星锁阵",
+      "shape": "star_cross",
+      "hint": "首次遭遇铁锁🔒 · 先解金色🔑钥匙绳破除中锁！",
+      "guide": {
+        "type": "ellipse",
+        "rx": 120,
+        "ry": 120
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 184,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 265,
+          "y": 219,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 300,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 265,
+          "y": 389,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 180,
+          "y": 424,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 95,
+          "y": 389,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 60,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 95,
+          "y": 219,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 126,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 234,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 9,
+          "b": 8,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 4,
+          "b": 0,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 2,
+          "b": 6,
+          "z": 3,
+          "isKey": true
+        },
+        {
+          "id": "r3",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 3,
+          "b": 7,
+          "z": 4,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 5,
+      "optimalMoves": 2,
+      "maxMoves": 10,
+      "lockedPinId": 10,
+      "solutionPath": [
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 1
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 0
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "name": "双角沙漏",
+      "shape": "hourglass",
+      "hint": "沙漏对称孔位 · 注意上下两端的交错牵制",
+      "guide": {
+        "type": "poly",
+        "pts": [
+          {
+            "x": 66,
+            "y": 170
+          },
+          {
+            "x": 294,
+            "y": 170
+          },
+          {
+            "x": 180,
+            "y": 304
+          },
+          {
+            "x": 294,
+            "y": 438
+          },
+          {
+            "x": 66,
+            "y": 438
+          },
+          {
+            "x": 180,
+            "y": 304
+          }
+        ]
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 74,
+          "y": 170,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 180,
+          "y": 162,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 286,
+          "y": 170,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 108,
+          "y": 234,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 252,
+          "y": 234,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 64,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 296,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 108,
+          "y": 374,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 252,
+          "y": 374,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 74,
+          "y": 438,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 180,
+          "y": 446,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 286,
+          "y": 438,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 3,
+          "b": 4,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 8,
+          "b": 0,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 10,
+          "b": 1,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 2,
+          "b": 7,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 6,
+          "b": 9,
+          "z": 5,
+          "isKey": true
+        }
+      ],
+      "initialCrossings": 8,
+      "optimalMoves": 3,
+      "maxMoves": 10,
+      "lockedPinId": 12,
+      "solutionPath": [
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 5
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "name": "五芒星芒",
+      "shape": "pentagram",
+      "hint": "五芒星内外双环 · 5 根彩绳密织穿插",
+      "guide": {
+        "type": "ellipse",
+        "rx": 124,
+        "ry": 124
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 178,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 300,
+          "y": 265,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 254,
+          "y": 406,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 106,
+          "y": 406,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 60,
+          "y": 265,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 220,
+          "y": 249,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 245,
+          "y": 325,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 180,
+          "y": 372,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 115,
+          "y": 325,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 140,
+          "y": 249,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 48,
+          "y": 420,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 312,
+          "y": 420,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 2,
+          "b": 4,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 7,
+          "b": 0,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 6,
+          "b": 10,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 11,
+          "b": 8,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 3,
+          "b": 5,
+          "z": 5,
+          "isKey": true
+        }
+      ],
+      "initialCrossings": 10,
+      "optimalMoves": 4,
+      "maxMoves": 11,
+      "lockedPinId": 12,
+      "solutionPath": [
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 9
+        },
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 1
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 0
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "name": "蝶翼双环",
+      "shape": "butterfly",
+      "hint": "蝶翼双簇孔阵 · 利用翅膀尖端空位腾挪",
+      "guide": {
+        "type": "dual_ellipse",
+        "dx": 64,
+        "rx": 68,
+        "ry": 110
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 52,
+          "y": 214,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 96,
+          "y": 168,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 132,
+          "y": 224,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 60,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 84,
+          "y": 394,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 132,
+          "y": 430,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 308,
+          "y": 214,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 264,
+          "y": 168,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 228,
+          "y": 224,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 300,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 276,
+          "y": 394,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 228,
+          "y": 430,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 3,
+          "b": 10,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 7,
+          "b": 5,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 4,
+          "b": 6,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 0,
+          "b": 9,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 2,
+          "b": 11,
+          "z": 5,
+          "isKey": true
+        }
+      ],
+      "initialCrossings": 9,
+      "optimalMoves": 3,
+      "maxMoves": 11,
+      "lockedPinId": 12,
+      "solutionPath": [
+        {
+          "ropeIndex": 1,
+          "end": 1,
+          "to": 1
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 1
+        },
+        {
+          "ropeIndex": 4,
+          "end": 0,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "name": "菱钻切面",
+      "shape": "diamond",
+      "hint": "钻石双层切面 · 先破钥匙绳激活核心空孔",
+      "guide": {
+        "type": "poly",
+        "pts": [
+          {
+            "x": 180,
+            "y": 152
+          },
+          {
+            "x": 310,
+            "y": 304
+          },
+          {
+            "x": 180,
+            "y": 454
+          },
+          {
+            "x": 50,
+            "y": 304
+          }
+        ]
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 156,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 108,
+          "y": 204,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 252,
+          "y": 204,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 52,
+          "y": 292,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 308,
+          "y": 292,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 108,
+          "y": 398,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 252,
+          "y": 398,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 180,
+          "y": 448,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 224,
+          "y": 260,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 224,
+          "y": 348,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 136,
+          "y": 348,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 136,
+          "y": 260,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 3,
+          "b": 4,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 6,
+          "b": 11,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 10,
+          "b": 2,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 0,
+          "b": 7,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 1,
+          "b": 9,
+          "z": 5,
+          "isKey": true
+        }
+      ],
+      "initialCrossings": 9,
+      "optimalMoves": 3,
+      "maxMoves": 12,
+      "lockedPinId": 12,
+      "solutionPath": [
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 8
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 4
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "name": "三峰皇冠",
+      "shape": "crown",
+      "hint": "皇冠三峰高耸 · 顶峰空孔可作为绝佳中转站",
+      "guide": {
+        "type": "poly",
+        "pts": [
+          {
+            "x": 52,
+            "y": 210
+          },
+          {
+            "x": 114,
+            "y": 284
+          },
+          {
+            "x": 180,
+            "y": 168
+          },
+          {
+            "x": 246,
+            "y": 284
+          },
+          {
+            "x": 308,
+            "y": 210
+          },
+          {
+            "x": 284,
+            "y": 426
+          },
+          {
+            "x": 76,
+            "y": 426
+          }
+        ]
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 54,
+          "y": 210,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 180,
+          "y": 164,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 306,
+          "y": 210,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 116,
+          "y": 246,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 244,
+          "y": 246,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 58,
+          "y": 332,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 302,
+          "y": 332,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 84,
+          "y": 424,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 136,
+          "y": 444,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 224,
+          "y": 444,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 276,
+          "y": 424,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 124,
+          "y": 348,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 236,
+          "y": 348,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 180,
+          "y": 378,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 180,
+          "y": 290,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 4,
+          "b": 8,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 6,
+          "b": 13,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 12,
+          "b": 3,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 0,
+          "b": 10,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 2,
+          "b": 7,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 1,
+          "b": 9,
+          "z": 6,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 11,
+      "optimalMoves": 4,
+      "maxMoves": 12,
+      "lockedPinId": 14,
+      "solutionPath": [
+        {
+          "ropeIndex": 3,
+          "end": 1,
+          "to": 5
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 10
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 6
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 0
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "name": "心动结缘",
+      "shape": "heart",
+      "hint": "爱心轮廓阵 · 6 根彩绳斜向拉扯，注意底部尖端",
+      "guide": {
+        "type": "ellipse",
+        "rx": 126,
+        "ry": 126
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 114,
+          "y": 172,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 246,
+          "y": 172,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 64,
+          "y": 210,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 180,
+          "y": 212,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 296,
+          "y": 210,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 52,
+          "y": 282,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 308,
+          "y": 282,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 82,
+          "y": 354,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 278,
+          "y": 354,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 128,
+          "y": 412,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 232,
+          "y": 412,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 180,
+          "y": 452,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 124,
+          "y": 286,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 236,
+          "y": 286,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 180,
+          "y": 316,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 8,
+          "b": 12,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 6,
+          "b": 9,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 5,
+          "b": 4,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 11,
+          "b": 1,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 2,
+          "b": 13,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 10,
+          "b": 3,
+          "z": 6,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 11,
+      "optimalMoves": 4,
+      "maxMoves": 12,
+      "lockedPinId": 14,
+      "solutionPath": [
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 7
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 0
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "name": "十全圆环",
+      "shape": "circle_boss",
+      "hint": "前十关 Boss 局 · 经典十二宫圆环，步数紧凑！",
+      "guide": {
+        "type": "ellipse",
+        "rx": 126,
+        "ry": 126
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 178,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 243,
+          "y": 195,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 289,
+          "y": 241,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 306,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 289,
+          "y": 367,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 243,
+          "y": 413,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 180,
+          "y": 430,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 117,
+          "y": 413,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 71,
+          "y": 367,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 54,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 71,
+          "y": 241,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 117,
+          "y": 195,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 124,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 236,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 1,
+          "b": 7,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 3,
+          "b": 8,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 13,
+          "b": 11,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 6,
+          "b": 0,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 9,
+          "b": 2,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 4,
+          "b": 10,
+          "z": 6,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 12,
+      "optimalMoves": 4,
+      "maxMoves": 12,
+      "lockedPinId": 14,
+      "solutionPath": [
+        {
+          "ropeIndex": 3,
+          "end": 1,
+          "to": 5
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 5
+        },
+        {
+          "ropeIndex": 4,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "level": 11,
+      "name": "猫爪肉垫",
+      "shape": "cat_paw",
+      "hint": "4 趾猫爪肉垫阵 · 指尖外孔分布分散，注意跨爪穿绳",
+      "guide": {
+        "type": "cat_paw"
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 54,
+          "y": 248,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 64,
+          "y": 204,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 126,
+          "y": 176,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 156,
+          "y": 152,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 204,
+          "y": 152,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 234,
+          "y": 176,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 296,
+          "y": 204,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 306,
+          "y": 248,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 96,
+          "y": 344,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 124,
+          "y": 418,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 180,
+          "y": 438,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 236,
+          "y": 418,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 264,
+          "y": 344,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 134,
+          "y": 282,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 226,
+          "y": 282,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 180,
+          "y": 340,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 1,
+          "b": 7,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 11,
+          "b": 3,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 10,
+          "b": 4,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 14,
+          "b": 0,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 13,
+          "b": 6,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 2,
+          "b": 12,
+          "z": 6,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 14,
+      "optimalMoves": 4,
+      "maxMoves": 13,
+      "lockedPinId": 15,
+      "solutionPath": [
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 5
+        },
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 4
+        },
+        {
+          "ropeIndex": 4,
+          "end": 0,
+          "to": 3
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "level": 12,
+      "name": "灵叶脉络",
+      "shape": "leaf",
+      "hint": "叶脉放射分布 · 从叶尖顺藤摸瓜解锁叶柄",
+      "guide": {
+        "type": "ellipse",
+        "rx": 102,
+        "ry": 138
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 152,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 112,
+          "y": 196,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 248,
+          "y": 196,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 74,
+          "y": 262,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 286,
+          "y": 262,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 76,
+          "y": 340,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 284,
+          "y": 340,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 118,
+          "y": 404,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 242,
+          "y": 404,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 180,
+          "y": 452,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 132,
+          "y": 256,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 228,
+          "y": 256,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 132,
+          "y": 352,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 228,
+          "y": 352,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 4,
+          "b": 10,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 8,
+          "b": 0,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 2,
+          "b": 7,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 3,
+          "b": 6,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 5,
+          "b": 11,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 1,
+          "b": 13,
+          "z": 6,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 13,
+      "optimalMoves": 4,
+      "maxMoves": 13,
+      "lockedPinId": 14,
+      "solutionPath": [
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 9
+        },
+        {
+          "ropeIndex": 4,
+          "end": 0,
+          "to": 2
+        },
+        {
+          "ropeIndex": 0,
+          "end": 1,
+          "to": 2
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "level": 13,
+      "name": "圣盾守护",
+      "shape": "shield",
+      "hint": "盾牌外廓 + 核心双翼 · 先理出外盾斜线",
+      "guide": {
+        "type": "poly",
+        "pts": [
+          {
+            "x": 66,
+            "y": 178
+          },
+          {
+            "x": 180,
+            "y": 156
+          },
+          {
+            "x": 294,
+            "y": 178
+          },
+          {
+            "x": 288,
+            "y": 348
+          },
+          {
+            "x": 180,
+            "y": 450
+          },
+          {
+            "x": 72,
+            "y": 348
+          }
+        ]
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 66,
+          "y": 180,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 124,
+          "y": 166,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 180,
+          "y": 156,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 236,
+          "y": 166,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 294,
+          "y": 180,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 62,
+          "y": 268,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 298,
+          "y": 268,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 84,
+          "y": 356,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 276,
+          "y": 356,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 128,
+          "y": 414,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 232,
+          "y": 414,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 180,
+          "y": 450,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 124,
+          "y": 296,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 236,
+          "y": 296,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 180,
+          "y": 294,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 10,
+          "b": 1,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 0,
+          "b": 8,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 7,
+          "b": 6,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 3,
+          "b": 9,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 12,
+          "b": 2,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 13,
+          "b": 5,
+          "z": 6,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 13,
+      "optimalMoves": 4,
+      "maxMoves": 13,
+      "lockedPinId": 14,
+      "solutionPath": [
+        {
+          "ropeIndex": 0,
+          "end": 1,
+          "to": 11
+        },
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 10
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "name": "双肚葫芦",
+      "shape": "gourd",
+      "hint": "上下双腹窄腰 · 收窄的腰部孔位是关键咽喉",
+      "guide": {
+        "type": "gourd"
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 154,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 122,
+          "y": 180,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 238,
+          "y": 180,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 102,
+          "y": 232,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 258,
+          "y": 232,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 140,
+          "y": 274,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 220,
+          "y": 274,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 82,
+          "y": 334,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 278,
+          "y": 334,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 74,
+          "y": 394,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 286,
+          "y": 394,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 122,
+          "y": 442,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 238,
+          "y": 442,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 180,
+          "y": 452,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 130,
+          "y": 366,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 230,
+          "y": 366,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 180,
+          "y": 222,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 8,
+          "b": 13,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 14,
+          "b": 4,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 12,
+          "b": 5,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 3,
+          "b": 10,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 11,
+          "b": 2,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 7,
+          "b": 6,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 15,
+          "b": 1,
+          "z": 7,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 15,
+      "optimalMoves": 5,
+      "maxMoves": 13,
+      "lockedPinId": 16,
+      "solutionPath": [
+        {
+          "ropeIndex": 3,
+          "end": 1,
+          "to": 9
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 3
+        },
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 8
+        },
+        {
+          "ropeIndex": 4,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 0
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "name": "双鱼太极",
+      "shape": "taiji",
+      "hint": "圆弧 S 曲线错位分布 · 7 根长短交错",
+      "guide": {
+        "type": "ellipse",
+        "rx": 128,
+        "ry": 128
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 213,
+          "y": 180,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 271,
+          "y": 213,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 304,
+          "y": 271,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 304,
+          "y": 337,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 271,
+          "y": 395,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 213,
+          "y": 428,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 147,
+          "y": 428,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 89,
+          "y": 395,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 56,
+          "y": 337,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 56,
+          "y": 271,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 89,
+          "y": 213,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 147,
+          "y": 180,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 180,
+          "y": 242,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 180,
+          "y": 366,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 118,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 242,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 6,
+          "b": 0,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 12,
+          "b": 13,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 4,
+          "b": 11,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 7,
+          "b": 1,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 9,
+          "b": 3,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 14,
+          "b": 15,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 2,
+          "b": 8,
+          "z": 7,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 20,
+      "optimalMoves": 5,
+      "maxMoves": 13,
+      "lockedPinId": 16,
+      "solutionPath": [
+        {
+          "ropeIndex": 0,
+          "end": 1,
+          "to": 5
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 4,
+          "end": 1,
+          "to": 10
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 3
+        },
+        {
+          "ropeIndex": 6,
+          "end": 0,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "level": 16,
+      "name": "冰晶雪花",
+      "shape": "snowflake",
+      "hint": "六瓣雪花放射阵 · 外瓣与内角之间容易形成锁死",
+      "guide": {
+        "type": "ellipse",
+        "rx": 132,
+        "ry": 132
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 170,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 296,
+          "y": 237,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 296,
+          "y": 371,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 180,
+          "y": 438,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 64,
+          "y": 371,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 64,
+          "y": 237,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 219,
+          "y": 236,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 258,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 219,
+          "y": 372,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 141,
+          "y": 372,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 102,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 141,
+          "y": 236,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 124,
+          "y": 196,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 236,
+          "y": 196,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 124,
+          "y": 412,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 236,
+          "y": 412,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 9,
+          "b": 13,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 4,
+          "b": 1,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 14,
+          "b": 0,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 11,
+          "b": 6,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 8,
+          "b": 12,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 5,
+          "b": 2,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 10,
+          "b": 7,
+          "z": 7,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 17,
+      "optimalMoves": 5,
+      "maxMoves": 13,
+      "lockedPinId": 16,
+      "solutionPath": [
+        {
+          "ropeIndex": 4,
+          "end": 1,
+          "to": 3
+        },
+        {
+          "ropeIndex": 0,
+          "end": 1,
+          "to": 3
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 12
+        },
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 0
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "name": "星云螺线",
+      "shape": "spiral",
+      "hint": "黄金螺线孔阵 · 沿顺时针外圈抽丝剥茧",
+      "guide": {
+        "type": "ellipse",
+        "rx": 130,
+        "ry": 130
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 258,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 216,
+          "y": 267,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 238,
+          "y": 303,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 226,
+          "y": 348,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 181,
+          "y": 373,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 128,
+          "y": 358,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 99,
+          "y": 307,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 116,
+          "y": 245,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 176,
+          "y": 212,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 246,
+          "y": 231,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 284,
+          "y": 298,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 262,
+          "y": 377,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 187,
+          "y": 419,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 100,
+          "y": 396,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 53,
+          "y": 314,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 79,
+          "y": 218,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 13,
+          "b": 0,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 14,
+          "b": 2,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 11,
+          "b": 15,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 8,
+          "b": 4,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 3,
+          "b": 7,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 1,
+          "b": 5,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 12,
+          "b": 6,
+          "z": 7,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 17,
+      "optimalMoves": 5,
+      "maxMoves": 13,
+      "lockedPinId": 16,
+      "solutionPath": [
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 9
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 9
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 13
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 5
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "level": 18,
+      "name": "四叶幸运草",
+      "shape": "clover",
+      "hint": "四瓣簇团交汇 · 先理清单一花瓣再打通中央",
+      "guide": {
+        "type": "clover"
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 96,
+          "y": 180,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 138,
+          "y": 204,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 64,
+          "y": 224,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 108,
+          "y": 252,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 264,
+          "y": 180,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 222,
+          "y": 204,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 296,
+          "y": 224,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 252,
+          "y": 252,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 96,
+          "y": 428,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 138,
+          "y": 404,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 64,
+          "y": 384,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 108,
+          "y": 356,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 264,
+          "y": 428,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 222,
+          "y": 404,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 296,
+          "y": 384,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 252,
+          "y": 356,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 4,
+          "b": 9,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 3,
+          "b": 12,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 8,
+          "b": 7,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 10,
+          "b": 6,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 15,
+          "b": 0,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 13,
+          "b": 1,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 2,
+          "b": 14,
+          "z": 7,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 20,
+      "optimalMoves": 5,
+      "maxMoves": 14,
+      "lockedPinId": 16,
+      "solutionPath": [
+        {
+          "ropeIndex": 0,
+          "end": 1,
+          "to": 5
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 4
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 4
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 4
+        },
+        {
+          "ropeIndex": 6,
+          "end": 0,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "level": 19,
+      "name": "错角方鼎",
+      "shape": "citadel",
+      "hint": "错角重鼎 17 孔阵 · 8 根高密长绳封锁空间",
+      "guide": {
+        "type": "poly",
+        "pts": [
+          {
+            "x": 58,
+            "y": 168
+          },
+          {
+            "x": 302,
+            "y": 168
+          },
+          {
+            "x": 302,
+            "y": 440
+          },
+          {
+            "x": 58,
+            "y": 440
+          }
+        ]
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 64,
+          "y": 170,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 136,
+          "y": 162,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 224,
+          "y": 162,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 296,
+          "y": 170,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 54,
+          "y": 258,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 122,
+          "y": 236,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 238,
+          "y": 236,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 306,
+          "y": 258,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 54,
+          "y": 348,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 122,
+          "y": 372,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 238,
+          "y": 372,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 306,
+          "y": 348,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 64,
+          "y": 438,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 136,
+          "y": 446,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 224,
+          "y": 446,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 296,
+          "y": 438,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 180,
+          "y": 206,
+          "locked": false
+        },
+        {
+          "id": 17,
+          "x": 180,
+          "y": 402,
+          "locked": false
+        },
+        {
+          "id": 18,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 4,
+          "b": 6,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 0,
+          "b": 10,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 16,
+          "b": 13,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 1,
+          "b": 14,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 12,
+          "b": 11,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 9,
+          "b": 7,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 5,
+          "b": 15,
+          "z": 7,
+          "isKey": false
+        },
+        {
+          "id": "r7",
+          "name": "竹青绳",
+          "color": "#84CC16",
+          "highlight": "#BEF264",
+          "dark": "#4D7C0F",
+          "a": 8,
+          "b": 2,
+          "z": 8,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 20,
+      "optimalMoves": 5,
+      "maxMoves": 14,
+      "lockedPinId": 18,
+      "solutionPath": [
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 17
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 14
+        },
+        {
+          "ropeIndex": 6,
+          "end": 0,
+          "to": 13
+        },
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 11
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "name": "曜石双环",
+      "shape": "dual_ring_boss",
+      "hint": "第二十关 Boss 局 · 双层星环交织，每一步都要精算！",
+      "guide": {
+        "type": "ellipse",
+        "rx": 130,
+        "ry": 130
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 172,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 246,
+          "y": 190,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 294,
+          "y": 238,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 312,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 294,
+          "y": 370,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 246,
+          "y": 418,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 180,
+          "y": 436,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 114,
+          "y": 418,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 66,
+          "y": 370,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 48,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 66,
+          "y": 238,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 114,
+          "y": 190,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 213,
+          "y": 247,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 246,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 213,
+          "y": 361,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 147,
+          "y": 361,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 114,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 17,
+          "x": 147,
+          "y": 247,
+          "locked": false
+        },
+        {
+          "id": 18,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 6,
+          "b": 1,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 7,
+          "b": 2,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 3,
+          "b": 8,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 10,
+          "b": 12,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 13,
+          "b": 15,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 4,
+          "b": 16,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 11,
+          "b": 14,
+          "z": 7,
+          "isKey": false
+        },
+        {
+          "id": "r7",
+          "name": "竹青绳",
+          "color": "#84CC16",
+          "highlight": "#BEF264",
+          "dark": "#4D7C0F",
+          "a": 5,
+          "b": 0,
+          "z": 8,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 22,
+      "optimalMoves": 6,
+      "maxMoves": 14,
+      "lockedPinId": 18,
+      "solutionPath": [
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 9
+        },
+        {
+          "ropeIndex": 7,
+          "end": 1,
+          "to": 4
+        },
+        {
+          "ropeIndex": 6,
+          "end": 0,
+          "to": 4
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 0
+        }
+      ]
+    },
+    {
+      "level": 21,
+      "name": "幻蝶深结",
+      "shape": "twin_wings",
+      "hint": "宽翼双区高密纠缠 · 优先解放中轴线",
+      "guide": {
+        "type": "dual_ellipse",
+        "dx": 68,
+        "rx": 72,
+        "ry": 120
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 50,
+          "y": 194,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 96,
+          "y": 162,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 136,
+          "y": 210,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 46,
+          "y": 274,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 54,
+          "y": 354,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 94,
+          "y": 422,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 140,
+          "y": 444,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 310,
+          "y": 194,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 264,
+          "y": 162,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 224,
+          "y": 210,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 314,
+          "y": 274,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 306,
+          "y": 354,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 266,
+          "y": 422,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 220,
+          "y": 444,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 122,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 238,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 180,
+          "y": 186,
+          "locked": false
+        },
+        {
+          "id": 17,
+          "x": 180,
+          "y": 420,
+          "locked": false
+        },
+        {
+          "id": 18,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 10,
+          "b": 0,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 8,
+          "b": 14,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 6,
+          "b": 9,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 5,
+          "b": 16,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 1,
+          "b": 13,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 7,
+          "b": 4,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 12,
+          "b": 3,
+          "z": 7,
+          "isKey": false
+        },
+        {
+          "id": "r7",
+          "name": "竹青绳",
+          "color": "#84CC16",
+          "highlight": "#BEF264",
+          "dark": "#4D7C0F",
+          "a": 2,
+          "b": 17,
+          "z": 8,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 23,
+      "optimalMoves": 6,
+      "maxMoves": 14,
+      "lockedPinId": 18,
+      "solutionPath": [
+        {
+          "ropeIndex": 0,
+          "end": 1,
+          "to": 11
+        },
+        {
+          "ropeIndex": 4,
+          "end": 1,
+          "to": 0
+        },
+        {
+          "ropeIndex": 7,
+          "end": 0,
+          "to": 13
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "level": 22,
+      "name": "北斗七星",
+      "shape": "dipper",
+      "hint": "错落星座孔位 · 警惕对角穿插的长斜线",
+      "guide": {
+        "type": "ellipse",
+        "rx": 132,
+        "ry": 132
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 199,
+          "y": 171,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 277,
+          "y": 206,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 312,
+          "y": 281,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 300,
+          "y": 363,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 243,
+          "y": 422,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 161,
+          "y": 437,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 87,
+          "y": 400,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 48,
+          "y": 327,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 60,
+          "y": 245,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 117,
+          "y": 186,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 102,
+          "y": 224,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 244,
+          "y": 220,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 262,
+          "y": 318,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 212,
+          "y": 392,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 118,
+          "y": 382,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 92,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 158,
+          "y": 244,
+          "locked": false
+        },
+        {
+          "id": 17,
+          "x": 212,
+          "y": 288,
+          "locked": false
+        },
+        {
+          "id": 18,
+          "x": 180,
+          "y": 318,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 9,
+          "b": 4,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 1,
+          "b": 7,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 6,
+          "b": 17,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 13,
+          "b": 10,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 3,
+          "b": 8,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 0,
+          "b": 5,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 11,
+          "b": 14,
+          "z": 7,
+          "isKey": false
+        },
+        {
+          "id": "r7",
+          "name": "竹青绳",
+          "color": "#84CC16",
+          "highlight": "#BEF264",
+          "dark": "#4D7C0F",
+          "a": 15,
+          "b": 12,
+          "z": 8,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 25,
+      "optimalMoves": 6,
+      "maxMoves": 14,
+      "lockedPinId": 18,
+      "solutionPath": [
+        {
+          "ropeIndex": 4,
+          "end": 1,
+          "to": 2
+        },
+        {
+          "ropeIndex": 5,
+          "end": 1,
+          "to": 16
+        },
+        {
+          "ropeIndex": 6,
+          "end": 0,
+          "to": 5
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 2
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 0
+        }
+      ]
+    },
+    {
+      "level": 23,
+      "name": "青莲怒放",
+      "shape": "lotus",
+      "hint": "莲瓣重重遮掩 · 解开外瓣释放内芯通道",
+      "guide": {
+        "type": "ellipse",
+        "rx": 130,
+        "ry": 130
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 150,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 118,
+          "y": 174,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 242,
+          "y": 174,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 70,
+          "y": 228,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 290,
+          "y": 228,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 52,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 308,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 76,
+          "y": 380,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 284,
+          "y": 380,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 130,
+          "y": 432,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 230,
+          "y": 432,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 180,
+          "y": 452,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 180,
+          "y": 232,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 242,
+          "y": 268,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 242,
+          "y": 340,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 180,
+          "y": 376,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 118,
+          "y": 340,
+          "locked": false
+        },
+        {
+          "id": 17,
+          "x": 118,
+          "y": 268,
+          "locked": false
+        },
+        {
+          "id": 18,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 10,
+          "b": 3,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 14,
+          "b": 17,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 15,
+          "b": 1,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 5,
+          "b": 8,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 12,
+          "b": 11,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 4,
+          "b": 7,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 9,
+          "b": 2,
+          "z": 7,
+          "isKey": false
+        },
+        {
+          "id": "r7",
+          "name": "竹青绳",
+          "color": "#84CC16",
+          "highlight": "#BEF264",
+          "dark": "#4D7C0F",
+          "a": 16,
+          "b": 13,
+          "z": 8,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 25,
+      "optimalMoves": 6,
+      "maxMoves": 14,
+      "lockedPinId": 18,
+      "solutionPath": [
+        {
+          "ropeIndex": 5,
+          "end": 1,
+          "to": 6
+        },
+        {
+          "ropeIndex": 6,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 7,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 4,
+          "end": 0,
+          "to": 7
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 0
+        }
+      ]
+    },
+    {
+      "level": 24,
+      "name": "天平星秤",
+      "shape": "scales",
+      "hint": "天平双盘满绳 · 先把一侧重结卸载到顶梁",
+      "guide": {
+        "type": "dual_ellipse",
+        "dx": 66,
+        "rx": 64,
+        "ry": 118
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 154,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 116,
+          "y": 168,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 244,
+          "y": 168,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 58,
+          "y": 224,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 122,
+          "y": 246,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 238,
+          "y": 246,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 302,
+          "y": 224,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 48,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 112,
+          "y": 326,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 248,
+          "y": 326,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 312,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 64,
+          "y": 388,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 124,
+          "y": 416,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 236,
+          "y": 416,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 296,
+          "y": 388,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 140,
+          "y": 452,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 220,
+          "y": 452,
+          "locked": false
+        },
+        {
+          "id": 17,
+          "x": 180,
+          "y": 224,
+          "locked": false
+        },
+        {
+          "id": 18,
+          "x": 180,
+          "y": 318,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 2,
+          "b": 12,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 14,
+          "b": 3,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 11,
+          "b": 17,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 13,
+          "b": 1,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 8,
+          "b": 6,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 16,
+          "b": 0,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 9,
+          "b": 7,
+          "z": 7,
+          "isKey": false
+        },
+        {
+          "id": "r7",
+          "name": "竹青绳",
+          "color": "#84CC16",
+          "highlight": "#BEF264",
+          "dark": "#4D7C0F",
+          "a": 15,
+          "b": 4,
+          "z": 8,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 23,
+      "optimalMoves": 6,
+      "maxMoves": 14,
+      "lockedPinId": 18,
+      "solutionPath": [
+        {
+          "ropeIndex": 1,
+          "end": 1,
+          "to": 10
+        },
+        {
+          "ropeIndex": 6,
+          "end": 0,
+          "to": 3
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 3
+        },
+        {
+          "ropeIndex": 7,
+          "end": 0,
+          "to": 1
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 3
+        },
+        {
+          "ropeIndex": 4,
+          "end": 0,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "name": "太阳金轮",
+      "shape": "sunburst",
+      "hint": "9 绳太阳轮 · 辐射交叉极多，钥匙绳优先！",
+      "guide": {
+        "type": "ellipse",
+        "rx": 134,
+        "ry": 134
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 170,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 247,
+          "y": 188,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 296,
+          "y": 237,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 314,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 296,
+          "y": 371,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 247,
+          "y": 420,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 180,
+          "y": 438,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 113,
+          "y": 420,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 64,
+          "y": 371,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 46,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 64,
+          "y": 237,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 113,
+          "y": 188,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 208,
+          "y": 237,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 247,
+          "y": 276,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 247,
+          "y": 332,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 208,
+          "y": 371,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 152,
+          "y": 371,
+          "locked": false
+        },
+        {
+          "id": 17,
+          "x": 113,
+          "y": 332,
+          "locked": false
+        },
+        {
+          "id": 18,
+          "x": 113,
+          "y": 276,
+          "locked": false
+        },
+        {
+          "id": 19,
+          "x": 152,
+          "y": 237,
+          "locked": false
+        },
+        {
+          "id": 20,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 11,
+          "b": 15,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 4,
+          "b": 19,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 8,
+          "b": 2,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 12,
+          "b": 17,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 6,
+          "b": 0,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 10,
+          "b": 14,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 9,
+          "b": 13,
+          "z": 7,
+          "isKey": false
+        },
+        {
+          "id": "r7",
+          "name": "竹青绳",
+          "color": "#84CC16",
+          "highlight": "#BEF264",
+          "dark": "#4D7C0F",
+          "a": 5,
+          "b": 18,
+          "z": 8,
+          "isKey": false
+        },
+        {
+          "id": "r8",
+          "name": "琥珀绳",
+          "color": "#FB923C",
+          "highlight": "#FED7AA",
+          "dark": "#C2410C",
+          "a": 7,
+          "b": 1,
+          "z": 9,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 29,
+      "optimalMoves": 6,
+      "maxMoves": 15,
+      "lockedPinId": 20,
+      "solutionPath": [
+        {
+          "ropeIndex": 4,
+          "end": 1,
+          "to": 16
+        },
+        {
+          "ropeIndex": 6,
+          "end": 0,
+          "to": 3
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 3
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 8
+        },
+        {
+          "ropeIndex": 8,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "level": 26,
+      "name": "蛛网迷踪",
+      "shape": "web",
+      "hint": "9 绳蛛网密阵 · 善用外缘空孔绕道出线",
+      "guide": {
+        "type": "ellipse",
+        "rx": 134,
+        "ry": 134
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 168,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 260,
+          "y": 194,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 309,
+          "y": 262,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 309,
+          "y": 346,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 260,
+          "y": 414,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 180,
+          "y": 440,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 100,
+          "y": 414,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 51,
+          "y": 346,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 51,
+          "y": 262,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 100,
+          "y": 194,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 203,
+          "y": 232,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 248,
+          "y": 269,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 252,
+          "y": 327,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 215,
+          "y": 372,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 157,
+          "y": 376,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 112,
+          "y": 339,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 108,
+          "y": 281,
+          "locked": false
+        },
+        {
+          "id": 17,
+          "x": 145,
+          "y": 236,
+          "locked": false
+        },
+        {
+          "id": 18,
+          "x": 138,
+          "y": 170,
+          "locked": false
+        },
+        {
+          "id": 19,
+          "x": 222,
+          "y": 438,
+          "locked": false
+        },
+        {
+          "id": 20,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 3,
+          "b": 8,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 4,
+          "b": 10,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 0,
+          "b": 14,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 19,
+          "b": 18,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 12,
+          "b": 9,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 11,
+          "b": 15,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 1,
+          "b": 5,
+          "z": 7,
+          "isKey": false
+        },
+        {
+          "id": "r7",
+          "name": "竹青绳",
+          "color": "#84CC16",
+          "highlight": "#BEF264",
+          "dark": "#4D7C0F",
+          "a": 6,
+          "b": 2,
+          "z": 8,
+          "isKey": false
+        },
+        {
+          "id": "r8",
+          "name": "琥珀绳",
+          "color": "#FB923C",
+          "highlight": "#FED7AA",
+          "dark": "#C2410C",
+          "a": 13,
+          "b": 16,
+          "z": 9,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 27,
+      "optimalMoves": 6,
+      "maxMoves": 15,
+      "lockedPinId": 20,
+      "solutionPath": [
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 7
+        },
+        {
+          "ropeIndex": 6,
+          "end": 1,
+          "to": 11
+        },
+        {
+          "ropeIndex": 3,
+          "end": 1,
+          "to": 5
+        },
+        {
+          "ropeIndex": 7,
+          "end": 0,
+          "to": 1
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 5
+        },
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 0
+        }
+      ]
+    },
+    {
+      "level": 27,
+      "name": "秘境金塔",
+      "shape": "pyramid",
+      "hint": "阶梯金字塔 · 底座密集绳组极易互咬",
+      "guide": {
+        "type": "poly",
+        "pts": [
+          {
+            "x": 180,
+            "y": 152
+          },
+          {
+            "x": 316,
+            "y": 442
+          },
+          {
+            "x": 44,
+            "y": 442
+          }
+        ]
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 152,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 132,
+          "y": 204,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 228,
+          "y": 204,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 96,
+          "y": 260,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 180,
+          "y": 242,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 264,
+          "y": 260,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 64,
+          "y": 322,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 136,
+          "y": 318,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 224,
+          "y": 318,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 296,
+          "y": 322,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 48,
+          "y": 388,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 112,
+          "y": 392,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 248,
+          "y": 392,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 312,
+          "y": 388,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 62,
+          "y": 446,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 138,
+          "y": 452,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 222,
+          "y": 452,
+          "locked": false
+        },
+        {
+          "id": 17,
+          "x": 298,
+          "y": 446,
+          "locked": false
+        },
+        {
+          "id": 18,
+          "x": 180,
+          "y": 392,
+          "locked": false
+        },
+        {
+          "id": 19,
+          "x": 180,
+          "y": 316,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 6,
+          "b": 9,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 15,
+          "b": 3,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 7,
+          "b": 13,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 2,
+          "b": 18,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 11,
+          "b": 0,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 10,
+          "b": 5,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 14,
+          "b": 8,
+          "z": 7,
+          "isKey": false
+        },
+        {
+          "id": "r7",
+          "name": "竹青绳",
+          "color": "#84CC16",
+          "highlight": "#BEF264",
+          "dark": "#4D7C0F",
+          "a": 12,
+          "b": 1,
+          "z": 8,
+          "isKey": false
+        },
+        {
+          "id": "r8",
+          "name": "琥珀绳",
+          "color": "#FB923C",
+          "highlight": "#FED7AA",
+          "dark": "#C2410C",
+          "a": 4,
+          "b": 16,
+          "z": 9,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 27,
+      "optimalMoves": 7,
+      "maxMoves": 15,
+      "lockedPinId": 19,
+      "solutionPath": [
+        {
+          "ropeIndex": 7,
+          "end": 1,
+          "to": 17
+        },
+        {
+          "ropeIndex": 0,
+          "end": 1,
+          "to": 1
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 9
+        },
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 1
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 5
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 15
+        },
+        {
+          "ropeIndex": 6,
+          "end": 0,
+          "to": 0
+        }
+      ]
+    },
+    {
+      "level": 28,
+      "name": "双剑交锋",
+      "shape": "twin_blades",
+      "hint": "交叉双剑阵 · 27+ 处重结，找准最外层突破口",
+      "guide": {
+        "type": "ellipse",
+        "rx": 134,
+        "ry": 134
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 170,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 238,
+          "y": 183,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 285,
+          "y": 220,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 311,
+          "y": 274,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 311,
+          "y": 334,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 285,
+          "y": 388,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 238,
+          "y": 425,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 180,
+          "y": 438,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 122,
+          "y": 425,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 75,
+          "y": 388,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 49,
+          "y": 334,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 49,
+          "y": 274,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 75,
+          "y": 220,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 122,
+          "y": 183,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 214,
+          "y": 245,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 248,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 214,
+          "y": 363,
+          "locked": false
+        },
+        {
+          "id": 17,
+          "x": 146,
+          "y": 363,
+          "locked": false
+        },
+        {
+          "id": 18,
+          "x": 112,
+          "y": 304,
+          "locked": false
+        },
+        {
+          "id": 19,
+          "x": 146,
+          "y": 245,
+          "locked": false
+        },
+        {
+          "id": 20,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 8,
+          "b": 1,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 12,
+          "b": 16,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 17,
+          "b": 15,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 6,
+          "b": 13,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 9,
+          "b": 19,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 7,
+          "b": 0,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 4,
+          "b": 11,
+          "z": 7,
+          "isKey": false
+        },
+        {
+          "id": "r7",
+          "name": "竹青绳",
+          "color": "#84CC16",
+          "highlight": "#BEF264",
+          "dark": "#4D7C0F",
+          "a": 18,
+          "b": 14,
+          "z": 8,
+          "isKey": false
+        },
+        {
+          "id": "r8",
+          "name": "琥珀绳",
+          "color": "#FB923C",
+          "highlight": "#FED7AA",
+          "dark": "#C2410C",
+          "a": 10,
+          "b": 2,
+          "z": 9,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 30,
+      "optimalMoves": 7,
+      "maxMoves": 15,
+      "lockedPinId": 20,
+      "solutionPath": [
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 5
+        },
+        {
+          "ropeIndex": 6,
+          "end": 0,
+          "to": 12
+        },
+        {
+          "ropeIndex": 7,
+          "end": 1,
+          "to": 11
+        },
+        {
+          "ropeIndex": 8,
+          "end": 0,
+          "to": 3
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 2
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 1
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "level": 29,
+      "name": "荣耀金冠",
+      "shape": "royal_crown",
+      "hint": "十绳皇冠大阵 · 仅剩少量空孔极限腾挪",
+      "guide": {
+        "type": "poly",
+        "pts": [
+          {
+            "x": 48,
+            "y": 202
+          },
+          {
+            "x": 116,
+            "y": 266
+          },
+          {
+            "x": 180,
+            "y": 152
+          },
+          {
+            "x": 244,
+            "y": 266
+          },
+          {
+            "x": 312,
+            "y": 202
+          },
+          {
+            "x": 294,
+            "y": 440
+          },
+          {
+            "x": 66,
+            "y": 440
+          }
+        ]
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 50,
+          "y": 202,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 112,
+          "y": 170,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 180,
+          "y": 152,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 248,
+          "y": 170,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 310,
+          "y": 202,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 46,
+          "y": 280,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 122,
+          "y": 256,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 238,
+          "y": 256,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 314,
+          "y": 280,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 52,
+          "y": 360,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 112,
+          "y": 344,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 248,
+          "y": 344,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 308,
+          "y": 360,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 70,
+          "y": 436,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 132,
+          "y": 450,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 180,
+          "y": 444,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 228,
+          "y": 450,
+          "locked": false
+        },
+        {
+          "id": 17,
+          "x": 290,
+          "y": 436,
+          "locked": false
+        },
+        {
+          "id": 18,
+          "x": 134,
+          "y": 392,
+          "locked": false
+        },
+        {
+          "id": 19,
+          "x": 226,
+          "y": 392,
+          "locked": false
+        },
+        {
+          "id": 20,
+          "x": 180,
+          "y": 214,
+          "locked": false
+        },
+        {
+          "id": 21,
+          "x": 180,
+          "y": 356,
+          "locked": false
+        },
+        {
+          "id": 22,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 11,
+          "b": 13,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 16,
+          "b": 20,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 5,
+          "b": 12,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 2,
+          "b": 15,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 21,
+          "b": 3,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 4,
+          "b": 14,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 7,
+          "b": 18,
+          "z": 7,
+          "isKey": false
+        },
+        {
+          "id": "r7",
+          "name": "竹青绳",
+          "color": "#84CC16",
+          "highlight": "#BEF264",
+          "dark": "#4D7C0F",
+          "a": 6,
+          "b": 19,
+          "z": 8,
+          "isKey": false
+        },
+        {
+          "id": "r8",
+          "name": "琥珀绳",
+          "color": "#FB923C",
+          "highlight": "#FED7AA",
+          "dark": "#C2410C",
+          "a": 8,
+          "b": 1,
+          "z": 9,
+          "isKey": false
+        },
+        {
+          "id": "r9",
+          "name": "碧玉绳",
+          "color": "#14B8A6",
+          "highlight": "#99F6E4",
+          "dark": "#0F766E",
+          "a": 0,
+          "b": 17,
+          "z": 10,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 32,
+      "optimalMoves": 7,
+      "maxMoves": 16,
+      "lockedPinId": 22,
+      "solutionPath": [
+        {
+          "ropeIndex": 9,
+          "end": 1,
+          "to": 9
+        },
+        {
+          "ropeIndex": 7,
+          "end": 0,
+          "to": 17
+        },
+        {
+          "ropeIndex": 1,
+          "end": 0,
+          "to": 0
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 16
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 15
+        },
+        {
+          "ropeIndex": 4,
+          "end": 0,
+          "to": 2
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "name": "深渊困局",
+      "shape": "abyss_boss",
+      "hint": "第 30 关 · 10 绳深渊星环终局！解开🔑破除中锁赢满堂彩",
+      "guide": {
+        "type": "ellipse",
+        "rx": 134,
+        "ry": 134
+      },
+      "pins": [
+        {
+          "id": 0,
+          "x": 180,
+          "y": 170,
+          "locked": false
+        },
+        {
+          "id": 1,
+          "x": 238,
+          "y": 183,
+          "locked": false
+        },
+        {
+          "id": 2,
+          "x": 285,
+          "y": 220,
+          "locked": false
+        },
+        {
+          "id": 3,
+          "x": 311,
+          "y": 274,
+          "locked": false
+        },
+        {
+          "id": 4,
+          "x": 311,
+          "y": 334,
+          "locked": false
+        },
+        {
+          "id": 5,
+          "x": 285,
+          "y": 388,
+          "locked": false
+        },
+        {
+          "id": 6,
+          "x": 238,
+          "y": 425,
+          "locked": false
+        },
+        {
+          "id": 7,
+          "x": 180,
+          "y": 438,
+          "locked": false
+        },
+        {
+          "id": 8,
+          "x": 122,
+          "y": 425,
+          "locked": false
+        },
+        {
+          "id": 9,
+          "x": 75,
+          "y": 388,
+          "locked": false
+        },
+        {
+          "id": 10,
+          "x": 49,
+          "y": 334,
+          "locked": false
+        },
+        {
+          "id": 11,
+          "x": 49,
+          "y": 274,
+          "locked": false
+        },
+        {
+          "id": 12,
+          "x": 75,
+          "y": 220,
+          "locked": false
+        },
+        {
+          "id": 13,
+          "x": 122,
+          "y": 183,
+          "locked": false
+        },
+        {
+          "id": 14,
+          "x": 206,
+          "y": 241,
+          "locked": false
+        },
+        {
+          "id": 15,
+          "x": 243,
+          "y": 278,
+          "locked": false
+        },
+        {
+          "id": 16,
+          "x": 243,
+          "y": 330,
+          "locked": false
+        },
+        {
+          "id": 17,
+          "x": 206,
+          "y": 367,
+          "locked": false
+        },
+        {
+          "id": 18,
+          "x": 154,
+          "y": 367,
+          "locked": false
+        },
+        {
+          "id": 19,
+          "x": 117,
+          "y": 330,
+          "locked": false
+        },
+        {
+          "id": 20,
+          "x": 117,
+          "y": 278,
+          "locked": false
+        },
+        {
+          "id": 21,
+          "x": 154,
+          "y": 241,
+          "locked": false
+        },
+        {
+          "id": 22,
+          "x": 180,
+          "y": 304,
+          "locked": true
+        }
+      ],
+      "ropes": [
+        {
+          "id": "r0",
+          "name": "红绳",
+          "color": "#F43F5E",
+          "highlight": "#FDA4AF",
+          "dark": "#BE123C",
+          "a": 16,
+          "b": 21,
+          "z": 1,
+          "isKey": false
+        },
+        {
+          "id": "r1",
+          "name": "青绳",
+          "color": "#06B6D4",
+          "highlight": "#A5F3FC",
+          "dark": "#0E7490",
+          "a": 9,
+          "b": 1,
+          "z": 2,
+          "isKey": false
+        },
+        {
+          "id": "r2",
+          "name": "紫绳",
+          "color": "#A855F7",
+          "highlight": "#D8B4FE",
+          "dark": "#7E22CE",
+          "a": 14,
+          "b": 17,
+          "z": 3,
+          "isKey": false
+        },
+        {
+          "id": "r3",
+          "name": "绿绳",
+          "color": "#10B981",
+          "highlight": "#6EE7B7",
+          "dark": "#047857",
+          "a": 2,
+          "b": 19,
+          "z": 4,
+          "isKey": false
+        },
+        {
+          "id": "r4",
+          "name": "钥匙绳",
+          "color": "#F59E0B",
+          "highlight": "#FDE68A",
+          "dark": "#B45309",
+          "a": 0,
+          "b": 6,
+          "z": 5,
+          "isKey": true
+        },
+        {
+          "id": "r5",
+          "name": "粉绳",
+          "color": "#EC4899",
+          "highlight": "#F9A8D4",
+          "dark": "#9D174D",
+          "a": 18,
+          "b": 3,
+          "z": 6,
+          "isKey": false
+        },
+        {
+          "id": "r6",
+          "name": "蓝绳",
+          "color": "#3B82F6",
+          "highlight": "#93C5FD",
+          "dark": "#1D4ED8",
+          "a": 15,
+          "b": 11,
+          "z": 7,
+          "isKey": false
+        },
+        {
+          "id": "r7",
+          "name": "竹青绳",
+          "color": "#84CC16",
+          "highlight": "#BEF264",
+          "dark": "#4D7C0F",
+          "a": 20,
+          "b": 4,
+          "z": 8,
+          "isKey": false
+        },
+        {
+          "id": "r8",
+          "name": "琥珀绳",
+          "color": "#FB923C",
+          "highlight": "#FED7AA",
+          "dark": "#C2410C",
+          "a": 10,
+          "b": 7,
+          "z": 9,
+          "isKey": false
+        },
+        {
+          "id": "r9",
+          "name": "碧玉绳",
+          "color": "#14B8A6",
+          "highlight": "#99F6E4",
+          "dark": "#0F766E",
+          "a": 13,
+          "b": 5,
+          "z": 10,
+          "isKey": false
+        }
+      ],
+      "initialCrossings": 32,
+      "optimalMoves": 7,
+      "maxMoves": 16,
+      "lockedPinId": 22,
+      "solutionPath": [
+        {
+          "ropeIndex": 1,
+          "end": 1,
+          "to": 8
+        },
+        {
+          "ropeIndex": 0,
+          "end": 0,
+          "to": 12
+        },
+        {
+          "ropeIndex": 2,
+          "end": 0,
+          "to": 7
+        },
+        {
+          "ropeIndex": 4,
+          "end": 0,
+          "to": 7
+        },
+        {
+          "ropeIndex": 9,
+          "end": 0,
+          "to": 6
+        },
+        {
+          "ropeIndex": 3,
+          "end": 0,
+          "to": 7
+        },
+        {
+          "ropeIndex": 5,
+          "end": 0,
+          "to": 0
+        }
+      ]
+    }
+  ]
+}
